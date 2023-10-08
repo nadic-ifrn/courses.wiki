@@ -10,8 +10,7 @@ npx create-expo-app -t expo-template-blank-typescript
 
 Você será perguntado se deseja instalar o script `create-expo-app`. Basta digitar **y** e pressionar **Enter**. Em seguida, dê um nome à aplicação e pressione **Enter**. O script irá finalizar a criação do projeto.
 
-
-![Untitled](Untitled.png)
+![Untitled](https://github.com/nadic-ifrn/courses/assets/95248045/0a583167-348d-4439-91a1-590e0342f77f)
 
 1. Abra o diretório em uma IDE de sua preferência (irei utilizar o Visual Studio Code) e você verá a estrutura de projeto padrão do Expo com TypeScript.
 
