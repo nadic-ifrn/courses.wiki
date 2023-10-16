@@ -425,11 +425,11 @@ Feito. Com isso o Android Studio estará instalado e agora basta você o utiliza
 
 [https://www.educative.io/answers/how-to-install-android-studio-in-ubuntu](https://www.educative.io/answers/how-to-install-android-studio-in-ubuntu)
 
-### 👋🏽 Olá, Mundo!
+## 👋🏽 Olá, Mundo!
 
 Com o ambiente configurado, agora podemos executar nossa primeira aplicação em React Native com TypeScript e ambiente Expo. Abra um terminal **(se estiver no Windows, abra em modo Administrador)** e siga as instruções abaixo.
 
-#### Rodando nossa primeira aplicação
+### Rodando nossa primeira aplicação
 
 - Abra um diretório de sua preferência e prepare os seguintes comandos:
 
@@ -561,15 +561,15 @@ Captura feita em 07/10/2023
 
 Finalizado! Essa foi a nossa primeira aplicação, um simples "Olá, mundo", para que possamos ter o nosso primeiro contato com o framework e a execução do ambiente. Em seguida, vamos construir aplicações mais complexas para praticar mais conceitos.
 
-#### Dica extra
+### Dica extra
 
-Em caso de travamento do emulador, falha na inicialização da aplicação, ou situações similares, você pode realizar um ***Cold Boot***, que irá resetar todo o cache e reverter possíveis erros de build. Para realizar essa ação, na tela de listagem dos dispositivos, clique no botão de três pontos e selecione a opção "Cold Boot Now".
+Em caso de travamento do emulador, falha na inicialização da aplicação, ou situações similares, você pode realizar um *Cold Boot*, que irá resetar todo o cache e reverter possíveis erros de build. Para realizar essa ação, na tela de listagem dos dispositivos, clique no botão de três pontos e selecione a opção "Cold Boot Now".
 
 ![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/1306800b-7169-4889-bc09-824b9937fc41)
 
 Captura feita em 07/10/2023
 
-#### Links úteis
+### Links úteis
 
 [https://docs.expo.dev/guides/typescript/](https://docs.expo.dev/guides/typescript/)
 
