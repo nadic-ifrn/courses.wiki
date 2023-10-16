@@ -33,25 +33,25 @@ Como uma consequência da *Consistência*, um sistema uniforme gera uma experiê
 
 Uma boa prática da área de design de interfaces, e até mesmo da área de programação, como iremos ver mais a frente, é utilizar o design atômico, nesse modelo os itens do sistema são separados analogicamente à estrutura de um átomo:
 
-#### Átomo
+#### Átomo:
 
 Parte mais básica e primordial do modelo, como exemplo podemos citar um simples Texto.
 
-#### Molécula
+#### Molécula:
 
 São conjuntos de átomos que formam um elemento que possui sentido visual, juntando um Texto, um Botão e um Ícone, iremos formar uma molécula.
 
-#### Organismo
+#### Organismo:
 
 Aqui já se torna uma estrutura mais complexa e preenchida, iremos juntar diversas moléculas para formar um organismo, podemos citar alguns exemplos em um site, como: um cabeçalho, um rodapé, uma lista de imagens, etc.
 
-#### Template
+#### Template:
 
 Aqui desvencilhamos da área química e partimos para a área de design, um template consiste em um conjunto de organismos que irão formar a estrutura de toda uma página, porém, com dados "mocados"
 
 - **Mocado**: informações fictícias ou simuladas que são usadas para representar dados reais, gíria que vem da expressão _mock-up_.
 
-#### Pages
+#### Pages:
 
 Nada mais é do que os próprios templates mas com dados reais, no caso dessa disciplina, iremos utilizar o termo "Telas" para se referir à Páginas.
 
@@ -65,8 +65,19 @@ https://medium.com/pretux/atomic-design-o-que-%C3%A9-como-surgiu-e-sua-import%C3
 [Rocketseat: Aula 01 - Estrutura visual do Design System ](https://www.youtube.com/watch?v=T8jUiXu8ISw&t=1s)
 
 ## 🖌️ Figma
+
+O Figma é uma das principais ferramentas de criação de design existentes, principalmente com foco em desenvolvimento de telas de aplicações, já que ele fornece diversas funcionalidades extremamente úteis para o desenvolvimento da mesma e por ser online, permite com que o projeto seja feito de forma colaborativa, com os membros do time criando e interagindo em tempo real. 
+
+Além disso, o Figma é uma ferramenta que pode ser utilizada gratuitamente. Faça a sua conta e/ou baixe a ferramenta para desktop [clicando aqui](https://www.figma.com/design-overview/).
+
 ## 📐 Dribbble e Behance
+
+Conforme cria-se novos modelos de interface, a criatividade tende a aumentar, entretanto, é comum que as ideias em algum momento se esgotem, portanto, é essencial que seja consumido conteúdo da área, desta forma, as plataformas [Dribbble](https://dribbble.com/) e [Behance](https://www.behance.net/) são primordiais para ter novas bases e inspirações, procure o conteúdo que desejar e poderar ver o que outras pessoas estão fazendo para aquela solução.
+
 ## 📚 Bibliotecas de componentes
+
+
+
 ## 💅 Criando componentes e aplicando estilos (styled-component)
 ## 📂 Projeto no Figma
 
