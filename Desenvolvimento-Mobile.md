@@ -33,25 +33,25 @@ Como uma consequência da *Consistência*, um sistema uniforme gera uma experiê
 
 Uma boa prática da área de design de interfaces, e até mesmo da área de programação, como iremos ver mais a frente, é utilizar o design atômico, nesse modelo os itens do sistema são separados analogicamente à estrutura de um átomo:
 
-#### Átomo:
+#### Átomo
 
 Parte mais básica e primordial do modelo, como exemplo podemos citar um simples Texto.
 
-#### Molécula:
+#### Molécula
 
 São conjuntos de átomos que formam um elemento que possui sentido visual, juntando um Texto, um Botão e um Ícone, iremos formar uma molécula.
 
-#### Organismo:
+#### Organismo
 
 Aqui já se torna uma estrutura mais complexa e preenchida, iremos juntar diversas moléculas para formar um organismo, podemos citar alguns exemplos em um site, como: um cabeçalho, um rodapé, uma lista de imagens, etc.
 
-#### Template:
+#### Template
 
 Aqui desvencilhamos da área química e partimos para a área de design, um template consiste em um conjunto de organismos que irão formar a estrutura de toda uma página, porém, com dados "mocados"
 
 - **Mocado**: informações fictícias ou simuladas que são usadas para representar dados reais, gíria que vem da expressão _mock-up_.
 
-#### Pages:
+#### Pages
 
 Nada mais é do que os próprios templates mas com dados reais, no caso dessa disciplina, iremos utilizar o termo "Telas" para se referir à Páginas.
 
