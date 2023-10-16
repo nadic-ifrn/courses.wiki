@@ -313,3 +313,114 @@ Captura feita em 07/10/2023
 ![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/18ebc05f-ffd8-46f4-bb1c-ca31ef3648e7)
 
 Captura feita em 07/10/2023
+
+### 🐧 Emulando no Linux
+
+Para começar, vamos tratar de instalar o Android Studio, o emulador Android, no Windows.
+
+#### Android Studio
+
+##### Instalação do Android Studio
+
+1. Para realizar a instalação do emulador e do Android Studio no linux, iremos usar alguns comandos, eles podem divergir de acordo com sua distribuição, reforço que aqui no material utilizaremos Arch Linux e Ubuntu.
+2. Iremos começar instalando os pacotes necessários:
+
+```bash
+# Arch Linux, para realizar a instalação no Arch é interessante que você possua algum gerenciador de pacotes AUR (pacotes da comunidade), irei utilizar o YAY.
+yay -S android-studio
+
+# Ubuntu
+sudo add-apt-repository ppa:maarten-fonville/android-studio
+sudo apt-get update
+sudo apt-get install android-studio
+```
+
+- Ao iniciar o Android Studio pela primeira vez, será perguntado se deseja importar configurações anteriores, não é o nosso caso, portanto, vamos marcar a opção “Do not import settings”.
+
+![Untitled](https://github.com/nadic-ifrn/courses/assets/95248045/1b556dda-94d5-41f6-a9ae-4c32dc4a548b)
+
+- Depois, será perguntado se você deseja enviar dados de análise para o Google, para melhorar que eles possam evoluir o projeto, isso fica a seu critério, não irá afetar o uso geral.
+
+![Untitled 1](https://github.com/nadic-ifrn/courses/assets/95248045/d7736fda-e7a3-423e-8c3b-636c02aabbce)
+
+- Então, irá aparecer a tela de boas-vindas do instalador, basta seguir clicar em “Next”.
+
+![Untitled 2](https://github.com/nadic-ifrn/courses/assets/95248045/8442603b-c69d-44d3-84e7-3d1e2cb352cb)
+
+- O instalador dá a opção de realizar a instalação de forma personalizada, escolhendo o que será baixado e configurações personalizadas, entretanto, iremos utilizar o “Standard”, ou seja, o padrão.
+
+![Untitled 3](https://github.com/nadic-ifrn/courses/assets/95248045/0d2a3880-b39d-47a7-a763-9dd6907ec081)
+
+- Você pode escolher o tema que preferir abaixo.
+
+![Untitled 4](https://github.com/nadic-ifrn/courses/assets/95248045/5da1afd0-af3e-4011-8751-81f12941fd39)
+
+- Nessa tela ele irá mostrar um resumo de tudo que será instalado e configurado
+
+![Untitled 5](https://github.com/nadic-ifrn/courses/assets/95248045/3c056055-a2e4-4af1-a75a-16b36784cc6d)
+
+- Para prosseguir para a próxima tela, é necessário que você aceite os termos e regras de uso do Android SDK. Sendo assim, clique nos dois menus dropdown e depois em “Accept”.
+![Untitled 6](https://github.com/nadic-ifrn/courses/assets/95248045/a6e9d9e5-51f4-490c-92ef-48dca136d735)
+
+
+- Dependendo do seu sistema, essa tela pode aparecer e ela apenas informa que você pode rodar a aplicação no modo perfomance, deixando um link para ajudar a ativá-lo.
+
+![Untitled 7](https://github.com/nadic-ifrn/courses/assets/95248045/5a9481a7-75ba-404d-ba9e-77b2d251681b)
+
+##### Executando o primeiro dispositivo virtual
+
+- Na tela inicial do Android Studio, clica em “More Actions” e selecione “Virtual Device Manager”
+
+![Untitled 8](https://github.com/nadic-ifrn/courses/assets/95248045/216b4171-b234-4191-9ff7-df2132e2f8a4)
+
+- Depois, clique em “Create device” e escolha um dispositivo, irei utilizar o Pixel 7 Pro. Então, clique em “Next”.
+
+![Untitled 9](https://github.com/nadic-ifrn/courses/assets/95248045/e5069bc8-e346-4099-a02a-e60f574aba71)
+
+
+- Agora vamos escolher o sistema operacional. Aqui iremos utilizar o API 34, basta clica no ícone de download que ele já irá baixar automaticamente.
+
+![Untitled 10](https://github.com/nadic-ifrn/courses/assets/95248045/1b6e61ea-94b1-4b6f-82b1-9833429e518c)
+
+
+- Aqui você poderá realizar configurações extras do emulador, como quantidade de RAM dedicada, quais dispositivos a câmera irá utilizar e afins. Para o propósito atual, não é necessário realizá-las, basta clicar em “Finish”.
+
+![Untitled 11](https://github.com/nadic-ifrn/courses/assets/95248045/9c4c3030-5440-48b1-97f9-cdb014c84eaa)
+
+
+- Na lista de dispositivos, clique no botão “Play”. Ao rodar a primeira vez, possa ser que ocorra algum erro como o abaixo
+
+![Untitled 12](https://github.com/nadic-ifrn/courses/assets/95248045/59a37ee5-e4e9-48dd-a167-309518da9855)
+
+- O que podemos fazer, é primeiro rodar a aplicação pelo Terminal para entender melhor o que aconteceu, portanto, abre um Terminal e digite:
+    
+    ```bash
+    android-studio
+    ```
+    
+    - Então, repita o processo de abrir o dispositivo virtual, no terminal irão aparecer os erros. No meu caso, o terminal jogou esses erros:
+        
+        ![Untitled 13](https://github.com/nadic-ifrn/courses/assets/95248045/c0f38d54-f265-4872-b7da-739415547e68)
+
+        
+    - Após diversos testes, identifiquei que o problema está em meu sistema não saber lidar com o Android Studio no Wayland, então, eu rodei o aplicativo pelo terminal com a flag QT_QPA_PLATFORM=xcb, comando completo abaixo.
+    
+    ```bash
+    QT_QPA_PLATFORM=xcb android-studio
+    ```
+    
+- Se tudo correu bem, agora quando executar o emulador, é para que ele apareça parecido com isso:
+
+![Untitled 14](https://github.com/nadic-ifrn/courses/assets/95248045/1a3db2f2-f9ce-4fac-96ed-05a7381140f7)
+
+Feito. Com isso o Android Studio estará instalado e agora basta você o utilizar para rodar suas aplicações mobile. Visite a página [Olá, Mundo!](https://www.notion.so/fa8c1d833a424ec6984bad0577a89b8a?pvs=21) para aprender como criar sua primeira aplicação React Native.
+
+#### Links úteis
+
+[https://developer.android.com/studio](https://developer.android.com/studio)
+
+[https://wiki.archlinux.org/title/android](https://wiki.archlinux.org/title/android)
+
+[https://www.edivaldobrito.com.br/instalar-android-studio-no-ubuntu/](https://www.edivaldobrito.com.br/instalar-android-studio-no-ubuntu/)
+
+[https://www.educative.io/answers/how-to-install-android-studio-in-ubuntu](https://www.educative.io/answers/how-to-install-android-studio-in-ubuntu)
