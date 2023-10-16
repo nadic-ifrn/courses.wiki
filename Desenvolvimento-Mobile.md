@@ -1,3 +1,75 @@
+# Princípios de design de interface para aplicativos
+
+## 🎨 Design System
+
+### O que é?
+Um Design System (Sistema de Design) é uma coleção de diretrizes, componentes, padrões e recursos de design que são consolidados e documentados para garantir a consistência na aparência e no comportamento de produtos ou aplicativos em uma organização. Ele descreve como os elementos de design, como cores, tipografia, ícones, componentes de interface do usuário e princípios de layout, devem ser usados em todo o projeto.
+
+### Por que utilizar?
+
+Esse padrão de desenvolvimento de sistemas permite com que vários pontos do projeto sejam aprimorados, como:
+
+#### Manutenção
+
+Com um design system, se é necessário alterar a cor de um botão, não é preciso mudar de um em um, basta fazer a alteração no componente principal e ela já será refletida em todo o sistema, gerando uma economia de esforço enorme.
+
+#### Escalabilidade
+
+Tendo em mãos componentes previamente feitos e com todas suas variações e estilos bem definidos, é muito mais simples de criar uma nova tela, funcionalidade e afins, já que não será necessário criar novos itens, apenas reutilizar os já existentes.
+
+#### Colaboração
+
+Fornecer um conjunto comum de diretrizes que ajude designers, desenvolvedores e outros membros da equipe a colaborar de maneira mais eficaz.
+
+#### Consistência
+
+Ao utilizar Design System, pode-se dizer que a interface irá seguir diversas diretrizes e organização previamente estipuladas, garantindo que o sistema se mantenha uniforme e coeso.
+
+#### UX (Experiência do Usuário)
+
+Como uma consequência da *Consistência*, um sistema uniforme gera uma experiência agradável, já que ele se tornará previsível e de fácil usabilidade.
+
+### Design Atômico
+
+Uma boa prática da área de design de interfaces, e até mesmo da área de programação, como iremos ver mais a frente, é utilizar o design atômico, nesse modelo os itens do sistema são separados analogicamente à estrutura de um átomo:
+
+#### Átomo:
+
+Parte mais básica e primordial do modelo, como exemplo podemos citar um simples Texto.
+
+#### Molécula:
+
+São conjuntos de átomos que formam um elemento que possui sentido visual, juntando um Texto, um Botão e um Ícone, iremos formar uma molécula.
+
+#### Organismo:
+
+Aqui já se torna uma estrutura mais complexa e preenchida, iremos juntar diversas moléculas para formar um organismo, podemos citar alguns exemplos em um site, como: um cabeçalho, um rodapé, uma lista de imagens, etc.
+
+#### Template:
+
+Aqui desvencilhamos da área química e partimos para a área de design, um template consiste em um conjunto de organismos que irão formar a estrutura de toda uma página, porém, com dados "mocados"
+
+- **Mocado**: informações fictícias ou simuladas que são usadas para representar dados reais, gíria que vem da expressão _mock-up_.
+
+#### Pages:
+
+Nada mais é do que os próprios templates mas com dados reais.
+
+### Links úteis
+https://www.figma.com/design-systems/
+
+https://www.figma.com/blog/how-to-build-your-design-system-in-figma/
+
+https://medium.com/pretux/atomic-design-o-que-%C3%A9-como-surgiu-e-sua-import%C3%A2ncia-para-a-cria%C3%A7%C3%A3o-do-design-system-e3ac7b5aca2c
+
+[Rocketseat: Aula 01 - Estrutura visual do Design System ](https://www.youtube.com/watch?v=T8jUiXu8ISw&t=1s)
+
+## 🖌️ Figma
+## 📐 Dribbble e Behance
+## 📚 Bibliotecas de componentes
+## 💅 Criando componentes e aplicando estilos (styled-component)
+## 📂 Projeto no Figma
+
 # Introdução ao desenvolvimento de aplicativos móveis
 
 ## 🤔 O que é?
