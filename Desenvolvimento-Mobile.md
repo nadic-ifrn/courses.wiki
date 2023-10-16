@@ -76,9 +76,20 @@ Conforme cria-se novos modelos de interface, a criatividade tende a aumentar, en
 
 ## 📚 Bibliotecas de componentes
 
-
+A comunidade de designers do Figma é bastante abrangente e colaborativa, sendo assim, é comum que existam diversas criações comunitárias, como plugins, componentes e interfaces. Nesse caso, existem diversas bibliotecas de ícones e componentes que podem ser muito bem utilizadas em qualquer design system. Por exemplo, a [Free Icon Pack 1600+ icons](https://www.figma.com/file/vbCpX3oySJljHBHUqMOlml/Free-Icon-Pack-1600%2B-icons-(Community)?type=design&node-id=2165-259&mode=design&t=NChqSVPurNoFXTta-0) possui diversos ícones e variantes deles que podem ser usados em vários cenários.
 
 ## 💅 Criando componentes e aplicando estilos (styled-component)
+
+Quando se trata de estilização no contexto do React Native, o framework que será utilizado nesta disciplina, existem três principais abordagens amplamente reconhecidas:
+
+- Objetos de StyleSheet: Esses objetos incorporam propriedades CSS in JavaScript, permitindo a definição de estilos de forma programática.
+
+- Styled Components: Esta é uma abordagem de estilização que utiliza propriedades CSS convencionais, tornando possível a inclusão de condições diretamente nos estilos. Isso proporciona uma maior flexibilidade na criação e aplicação de estilos.
+
+- Utilização de Bibliotecas de Componentes, como o Native Base: Essas bibliotecas de componentes oferecem a vantagem de permitir a estilização com base em propriedades passadas diretamente para o componente, simplificando a aplicação de estilos.
+
+Por questões de facilidade de aprendizado e manutenção, optaremos por utilizar Styled Components como nossa principal abordagem de estilização. Eles oferecem uma sintaxe amigável e flexibilidade para criar componentes e estilizá-los de forma eficaz no ambiente React Native.
+
 ## 📂 Projeto no Figma
 
 # Introdução ao desenvolvimento de aplicativos móveis
