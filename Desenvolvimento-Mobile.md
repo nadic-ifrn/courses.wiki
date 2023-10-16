@@ -72,7 +72,7 @@ Além disso, o Figma é uma ferramenta que pode ser utilizada gratuitamente. Fa�
 
 ## 📐 Dribbble e Behance
 
-Conforme cria-se novos modelos de interface, a criatividade tende a aumentar, entretanto, é comum que as ideias em algum momento se esgotem, portanto, é essencial que seja consumido conteúdo da área, desta forma, as plataformas [Dribbble](https://dribbble.com/) e [Behance](https://www.behance.net/) são primordiais para ter novas bases e inspirações, procure o conteúdo que desejar e poderar ver o que outras pessoas estão fazendo para aquela solução.
+Conforme cria-se novos modelos de interface, a criatividade tende a aumentar, entretanto, é comum que as ideias em algum momento se esgotem, portanto, é essencial que seja consumido conteúdo da área, desta forma, as plataformas [Dribbble](https://dribbble.com/) e [Behance](https://www.behance.net/) são primordiais para ter novas bases e inspirações, procure o conteúdo que desejar e poderá entender o que outras pessoas estão fazendo para solucionar o mesmo problema.
 
 ## 📚 Bibliotecas de componentes
 
