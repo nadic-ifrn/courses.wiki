@@ -117,7 +117,7 @@ Captura feita em 04/10/2023
 
 Com isso, o Git já será instalado e estará pronto para uso. Agora iremos partir para o próximo passo.
 
-#### Node.js
+#### Node e npm
 
 Para utilizar JavaScript, é essencial instalar o Node.js. Abaixo, forneceremos um guia sobre como fazer isso. [Clique aqui](https://nodejs.org/pt-br/download) para ser redirecionado para a página de download do Node.js. É recomendado instalar a versão LTS *(Long-Term Support)*.
 
@@ -220,3 +220,96 @@ nvm install --lts
 Pronto! O ambiente está preparado para ser utilizado. Continue para as próximas páginas para obter mais informações sobre como executar o projeto, seja em um emulador ou no seu celular.
 
 ## 📲 Emulador
+
+Ao desenvolver qualquer aplicação, é essencial poder visualizá-la durante o processo de desenvolvimento. Existem duas soluções interessantes para isso:
+
+1. Utilizar um emulador em seu computador para visualizar as alterações de código em tempo real. No entanto, em máquinas mais modestas, isso pode ser custoso e resultar em baixo desempenho.
+2. Utilizar seu próprio celular com o aplicativo Expo Go. Ele permite iniciar um ambiente de desenvolvimento e refletir as alterações diretamente no aplicativo. Essa é uma ótima solução para quem não consegue realizar a emulação diretamente no computador e também uma forma de visualizar a aplicação em um ambiente real.
+
+A seguir, abordaremos como configurar ambos nos principais sistemas operacionais.
+
+
+### 🪟 Emulando no Windows
+Para começar, vamos tratar de instalar o Android Studio, o emulador Android, no Windows.
+
+#### Android Studio
+
+##### Instalação do Android Studio
+
+1. O download pode ser feito através do link https://developer.android.com/studio, aceite os termos de uso e baixe o instalador;
+2. Após baixar o instalador, o execute para iniciar o procedimento de instalação;
+3. Na tela do instalador, a primeira coisa que irá ser questionado, é se desejar instalar o Android Virtual Device, que é propriamente o que estamos em busca, então, sim.
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/f033d0ee-a709-462c-b2a0-03170a35046b)
+
+Captura feita em 07/10/2023
+
+- Escolha o local de instalação, é recomendado que utilize o padrão.
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/d5bc43ba-bf95-400b-acab-55609c740788)
+
+Captura feita em 07/10/2023
+
+- Se não desejar que seja criado um atalho na área de trabalho, marque a caixa de seleção.
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/ddbaf5b8-f06a-4447-93bf-2bd1e0c8dc2f)
+
+Captura feita em 07/10/2023
+
+- Pronto, basta aguardar a instalação finalizar.
+
+##### Executando o primeiro dispositivo virtual
+
+Ao entrar a primeira vez no Android Studio, será perguntando se deseja enviar estatísticas de desenvolvimento para o Google, você pode optar por sim ou não, isso não irá afetar o desenvolvimento.
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/08cd1770-ec20-4328-beea-f923ce6bd749)
+
+Captura feita em 07/10/2023
+
+- Com o Android Studio aberto, clique em *More Actions* e depois em *Virtual Device Manager*
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/afe0675b-572e-4656-b4e1-852e5313e32a)
+
+Captura feita em 07/10/2023
+
+- Caso seja sua primeira vez no Android Studio, a tela seguinte terá uma lista vazia. De toda forma, clique em *Create Device*
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/11c6b6ea-dc1d-4c43-bf7b-3d2d6daa3a4c)
+
+Captura feita em 07/10/2023
+
+- Após isso, na janela seguinte, escolha um dispositivo de sua preferência, irei utilizar o *Pixel 7 Pro* e clique em **Next**
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/e38b4535-2dc1-4af9-be2c-e207496d17c4)
+
+Captura feita em 07/10/2023
+
+- Na janela seguinte, serão listados diversos sistemas operacionais recomendados, caso seja seu primeiro dispositivo, nenhuma delas estará baixada, então, uma deve ser escolhida e deve ser clicado no ícone de download. Irei utilizar o **Android 13.0 Tiramisu** para arquiteturas x86 e x64.
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/b9e855f1-1d7c-4632-825c-bc3738ee191f)
+
+Captura feita em 07/10/2023
+
+- Ao clicar no ícone de download do sistema desejado, ele já começará a ser baixado no pop-up que abrirá, quando a instalação finalizar, clique em *Finish* o pop-up fechará e então clique em *Next*
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/3051748a-93ad-4df0-ac02-eec162cb184a)
+
+Captura feita em 07/10/2023
+
+- Nessa tela, você consegue realizar mais alguns ajustes no seu dispositivo virtual, como quantidade de RAM que irá alocar, dispositivo de câmera que ele irá utilizar e outros. É recomendado que, inicialmente, utilize as opções padrão.
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/842be270-e48f-4d27-bf26-38ee6ce50f86)
+
+Captura feita em 07/10/2023
+
+- Pronto, após isso, o dispositivo está pronto para uso, basta clica no botão de *Play* e ele irá ser iniciado.
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/68226fa4-1081-41b9-be1a-960fb8651854)
+
+Captura feita em 07/10/2023
+
+- Por hora, o emulador ainda não possui grande usabilidade, mas será utilizado nos próximos passos para rodar a nossa primeira aplicação
+
+![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/18ebc05f-ffd8-46f4-bb1c-ca31ef3648e7)
+
+Captura feita em 07/10/2023
