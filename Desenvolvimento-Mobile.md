@@ -72,7 +72,7 @@ Além disso, o Figma é uma ferramenta que pode ser utilizada gratuitamente. Fa�
 
 ## 📐 Dribbble e Behance
 
-Conforme cria-se novos modelos de interface, a criatividade tende a aumentar, entretanto, é comum que as ideias em algum momento se esgotem, portanto, é essencial que seja consumido conteúdo da área, desta forma, as plataformas [Dribbble](https://dribbble.com/) e [Behance](https://www.behance.net/) são primordiais para ter novas bases e inspirações, procure o conteúdo que desejar e poderá entender o que outras pessoas estão fazendo para solucionar o mesmo problema.
+Conforme cria-se novos modelos de interface, a criatividade tende a aumentar, entretanto, é comum que as ideias em algum momento se esgotem, portanto, é essencial que seja consumido conteúdo da área, desta forma, as plataformas [Dribbble](https://dribbble.com/) e [Behance](https://www.behance.net/) são primordiais para ter novas bases e inspirações, procure o conteúdo que deseja e poderá enteder o que outras pessoas estão fazendo para solucionar o mesmo problema.
 
 ## 📚 Bibliotecas de componentes
 
@@ -447,8 +447,8 @@ sudo apt-get install android-studio
 ![Untitled 5](https://github.com/nadic-ifrn/courses/assets/95248045/3c056055-a2e4-4af1-a75a-16b36784cc6d)
 
 - Para prosseguir para a próxima tela, é necessário que você aceite os termos e regras de uso do Android SDK. Sendo assim, clique nos dois menus dropdown e depois em “Accept”.
-
 ![Untitled 6](https://github.com/nadic-ifrn/courses/assets/95248045/a6e9d9e5-51f4-490c-92ef-48dca136d735)
+
 
 - Dependendo do seu sistema, essa tela pode aparecer e ela apenas informa que você pode rodar a aplicação no modo perfomance, deixando um link para ajudar a ativá-lo.
 
@@ -527,13 +527,11 @@ npx create-expo-app -t expo-template-blank-typescript
 Você será perguntado se deseja instalar o script `create-expo-app`. Basta digitar **y** e pressionar **Enter**. Em seguida, dê um nome à aplicação e pressione **Enter**. O script irá finalizar a criação do projeto.
 
 ![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/d8b6feb9-7782-4de2-a4eb-6a4786791d72)
-
 Captura feita em 07/10/2023
 
 - Abra o diretório em uma IDE de sua preferência (irei utilizar o Visual Studio Code) e você verá a estrutura de projeto padrão do Expo com TypeScript.
 
 ![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/b8f30e97-3919-4a4e-b34c-98326d516ceb)
-
 Captura feita em 07/10/2023
 
 - Agora, podemos executar nossa aplicação base para testar o emulador. **Abra o emulador ou o Expo Go** e, em um terminal, execute:
@@ -646,7 +644,6 @@ const styles = StyleSheet.create({
 - Uma vez que o aplicativo esteja em execução, as alterações devem ser refletidas automaticamente. Portanto, ao visualizá-lo, você deve ver algo como:
 
 ![Captura feita em 07/10/2023](https://github.com/nadic-ifrn/courses/assets/95248045/ec5861c4-e197-4505-a242-30419b32baa2)
-
 Captura feita em 07/10/2023
 
 Finalizado! Essa foi a nossa primeira aplicação, um simples "Olá, mundo", para que possamos ter o nosso primeiro contato com o framework e a execução do ambiente. Em seguida, vamos construir aplicações mais complexas para praticar mais conceitos.
