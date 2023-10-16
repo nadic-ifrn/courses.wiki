@@ -1,31 +1,31 @@
-# 🤔 O que é?
+## 🤔 O que é?
 
 Hoje em dia, é comum para todo mundo ter um *smartphone* na mão, pronto para ser usado em quase todas as situações. À medida que os dias passam, cada vez mais aplicativos estão disponíveis, e, ao mesmo tempo, mais problemas surgem, estimulando a criação de novas soluções. E é nesse momento que entra em cena o desenvolvedor de aplicativos para dispositivos móveis. Eles são os responsáveis por programar soluções para resolver problemas do dia a dia e também desafios maiores.
 
 Mas, ao mergulhar no mundo móvel, nos deparamos com um problema: existem **muitos** tipos de dispositivos e versões de sistemas operacionais diferentes. Como a gente faz pra lidar com isso? Bem, a maior parte deste curso vai focar no desenvolvimento de aplicativos híbridos. Isso quer dizer que iremos desenvolver um único código e ele irá ser utilizado em aplicativos **tanto para iOS quanto para Android.** À medida que você for lendo os próximos conteúdos, vai entender como isso é possível, e ainda vai conhecer o React Native, que é uma ferramenta poderosa pra ajudar a resolver esse desafio.
 
-# ⚛️ React Native e Expo
+## ⚛️ React Native e Expo
 
 O React Native é uma ferramenta de desenvolvimento de aplicativos para dispositivos móveis que permite aos programadores criar apps para iOS e Android usando JavaScript e componentes reutilizáveis, tornando o processo mais eficiente. Já o Expo é uma biblioteca que simplifica ainda mais o desenvolvimento de apps React Native, fornecendo um conjunto de ferramentas e componentes pré-construídos que aceleram o desenvolvimento e facilitam a criação de aplicativos móveis sem a necessidade de lidar com configurações complexas, tornando a programação de aplicativos mais acessível para desenvolvedores iniciantes e experientes.
 
-# 🔨 Preparando o ambiente
+## 🔨 Preparando o ambiente
 
 O objetivo deste conteúdo é esclarecer como se preparar para desenvolver em React Native, desde a configuração do ambiente até a criação do primeiro diretório.
 
 Vamos abordar a configuração do ambiente nos três principais sistemas operacionais: Linux, Windows e MacOS.
 
-## 🪟 Windows
+### 🪟 Windows
 Para iniciar o desenvolvimento mobile no Windows, é necessário atender a alguns requisitos mínimos. Abaixo, explicaremos como instalar as dependências necessárias para executar o primeiro projeto em React Native usando [Expo](https://docs.expo.dev/).
 
 *Atualmente, recomenda-se executar o Expo usando o comando **`npx expo`**, sem a necessidade de instalar um pacote adicional.*
 
-### Dependências
+#### Dependências
 
 - Node.js
 - Node Package Manager (npm)
 - Git
 
-#### Git
+##### Git
 
 Começaremos pela instalação do Git. [Clique aqui](https://git-scm.com/download/win) para ser redirecionado à página de download para Windows. Selecione o instalador de acordo com a arquitetura do seu sistema: 32 ou 64 bits.
 
@@ -119,7 +119,7 @@ Captura feita em 04/10/2023
 
 Com isso, o Git já será instalado e estará pronto para uso. Agora iremos partir para o próximo passo.
 
-#### Node e npm
+##### Node e npm
 
 Para utilizar JavaScript, é essencial instalar o Node.js. Abaixo, forneceremos um guia sobre como fazer isso. [Clique aqui](https://nodejs.org/pt-br/download) para ser redirecionado para a página de download do Node.js. É recomendado instalar a versão LTS *(Long-Term Support)*.
 
@@ -165,7 +165,7 @@ npm -v
 
 Pronto, com isso o sistema estará preparado para o desenvolvimento de aplicações móveis. Siga para as próximas páginas para mais algumas dicas, como: IDE e Emulador.
 
-## 🐧 Linux
+### 🐧 Linux
 
 Para iniciar o desenvolvimento móvel no Linux, é necessário atender a alguns requisitos mínimos. Abaixo, explicaremos como instalar as dependências necessárias para executar o primeiro projeto em React Native usando [[Expo](https://docs.expo.dev/)](https://docs.expo.dev/).
 
@@ -173,13 +173,13 @@ Para iniciar o desenvolvimento móvel no Linux, é necessário atender a alguns 
 
 *Atualmente, recomenda-se executar o Expo através do comando **`npx expo`**, sem a necessidade de instalar um pacote adicional.*
 
-### Dependências
+#### Dependências
 
 - Node.js
 - Node Package Manager (npm)
 - Git
 
-#### Git
+##### Git
 
 Primeiramente, é essencial ter o Git instalado em sua máquina. Portanto, verifique se já está instalado e, caso contrário, instale-o.
 
@@ -198,7 +198,7 @@ sudo apt install git
 git --version
 ```
 
-#### Node e npm
+##### Node e npm
 
 Para uma forma mais generalizada e com maior controle, é recomendado instalar o Node através do pacote nvm. É esse método que iremos utilizar.
 
@@ -221,7 +221,7 @@ nvm install --lts
 
 Pronto! O ambiente está preparado para ser utilizado. Continue para as próximas páginas para obter mais informações sobre como executar o projeto, seja em um emulador ou no seu celular.
 
-## 📲 Emulador
+### 📲 Emulador
 
 Ao desenvolver qualquer aplicação, é essencial poder visualizá-la durante o processo de desenvolvimento. Existem duas soluções interessantes para isso:
 
@@ -231,12 +231,12 @@ Ao desenvolver qualquer aplicação, é essencial poder visualizá-la durante o 
 A seguir, abordaremos como configurar ambos nos principais sistemas operacionais.
 
 
-### 🪟 Emulando no Windows
+#### 🪟 Emulando no Windows
 Para começar, vamos tratar de instalar o Android Studio, o emulador Android, no Windows.
 
-#### Android Studio
+##### Android Studio
 
-##### Instalação do Android Studio
+###### Instalação do Android Studio
 
 1. O download pode ser feito através do link https://developer.android.com/studio, aceite os termos de uso e baixe o instalador;
 2. Após baixar o instalador, o execute para iniciar o procedimento de instalação;
@@ -260,7 +260,7 @@ Captura feita em 07/10/2023
 
 - Pronto, basta aguardar a instalação finalizar.
 
-##### Executando o primeiro dispositivo virtual
+###### Executando o primeiro dispositivo virtual
 
 Ao entrar a primeira vez no Android Studio, será perguntando se deseja enviar estatísticas de desenvolvimento para o Google, você pode optar por sim ou não, isso não irá afetar o desenvolvimento.
 
@@ -316,13 +316,13 @@ Captura feita em 07/10/2023
 
 Captura feita em 07/10/2023
 
-### 🐧 Emulando no Linux
+#### 🐧 Emulando no Linux
 
 Para começar, vamos tratar de instalar o Android Studio, o emulador Android, no Windows.
 
-#### Android Studio
+##### Android Studio
 
-##### Instalação do Android Studio
+###### Instalação do Android Studio
 
 1. Para realizar a instalação do emulador e do Android Studio no linux, iremos usar alguns comandos, eles podem divergir de acordo com sua distribuição, reforço que aqui no material utilizaremos Arch Linux e Ubuntu.
 2. Iremos começar instalando os pacotes necessários:
@@ -369,7 +369,7 @@ sudo apt-get install android-studio
 
 ![Untitled 7](https://github.com/nadic-ifrn/courses/assets/95248045/5a9481a7-75ba-404d-ba9e-77b2d251681b)
 
-##### Executando o primeiro dispositivo virtual
+###### Executando o primeiro dispositivo virtual
 
 - Na tela inicial do Android Studio, clica em “More Actions” e selecione “Virtual Device Manager”
 
@@ -417,7 +417,7 @@ sudo apt-get install android-studio
 
 Feito. Com isso o Android Studio estará instalado e agora basta você o utilizar para rodar suas aplicações mobile. Visite a página [Olá, Mundo!](https://www.notion.so/fa8c1d833a424ec6984bad0577a89b8a?pvs=21) para aprender como criar sua primeira aplicação React Native.
 
-#### Links úteis
+##### Links úteis
 
 [https://developer.android.com/studio](https://developer.android.com/studio)
 
@@ -427,11 +427,11 @@ Feito. Com isso o Android Studio estará instalado e agora basta você o utiliza
 
 [https://www.educative.io/answers/how-to-install-android-studio-in-ubuntu](https://www.educative.io/answers/how-to-install-android-studio-in-ubuntu)
 
-## 👋🏽 Olá, Mundo!
+### 👋🏽 Olá, Mundo!
 
 Com o ambiente configurado, agora podemos executar nossa primeira aplicação em React Native com TypeScript e ambiente Expo. Abra um terminal **(se estiver no Windows, abra em modo Administrador)** e siga as instruções abaixo.
 
-### Rodando nossa primeira aplicação
+#### Rodando nossa primeira aplicação
 
 - Abra um diretório de sua preferência e prepare os seguintes comandos:
 
@@ -563,7 +563,7 @@ Captura feita em 07/10/2023
 
 Finalizado! Essa foi a nossa primeira aplicação, um simples "Olá, mundo", para que possamos ter o nosso primeiro contato com o framework e a execução do ambiente. Em seguida, vamos construir aplicações mais complexas para praticar mais conceitos.
 
-### Dica extra
+#### Dica extra
 
 Em caso de travamento do emulador, falha na inicialização da aplicação, ou situações similares, você pode realizar um *Cold Boot*, que irá resetar todo o cache e reverter possíveis erros de build. Para realizar essa ação, na tela de listagem dos dispositivos, clique no botão de três pontos e selecione a opção "Cold Boot Now".
 
@@ -571,7 +571,7 @@ Em caso de travamento do emulador, falha na inicialização da aplicação, ou s
 
 Captura feita em 07/10/2023
 
-### Links úteis
+#### Links úteis
 
 [https://docs.expo.dev/guides/typescript/](https://docs.expo.dev/guides/typescript/)
 
