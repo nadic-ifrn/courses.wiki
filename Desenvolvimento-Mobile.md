@@ -6,6 +6,8 @@ Mas, ao mergulhar no mundo móvel, nos deparamos com um problema: existem **muit
 
 # ⚛️ React Native e Expo
 
+O React Native é uma ferramenta de desenvolvimento de aplicativos para dispositivos móveis que permite aos programadores criar apps para iOS e Android usando JavaScript e componentes reutilizáveis, tornando o processo mais eficiente. Já o Expo é uma biblioteca que simplifica ainda mais o desenvolvimento de apps React Native, fornecendo um conjunto de ferramentas e componentes pré-construídos que aceleram o desenvolvimento e facilitam a criação de aplicativos móveis sem a necessidade de lidar com configurações complexas, tornando a programação de aplicativos mais acessível para desenvolvedores iniciantes e experientes.
+
 # 🔨 Preparando o ambiente
 
 O objetivo deste conteúdo é esclarecer como se preparar para desenvolver em React Native, desde a configuração do ambiente até a criação do primeiro diretório.
