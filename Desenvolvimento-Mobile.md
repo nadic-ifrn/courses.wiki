@@ -53,7 +53,7 @@ Aqui desvencilhamos da área química e partimos para a área de design, um temp
 
 #### Pages:
 
-Nada mais é do que os próprios templates mas com dados reais.
+Nada mais é do que os próprios templates mas com dados reais, no caso dessa disciplina, iremos utilizar o termo "Telas" para se referir à Páginas.
 
 ### Links úteis
 https://www.figma.com/design-systems/
