@@ -56,6 +56,9 @@ Aqui desvencilhamos da área química e partimos para a área de design, um temp
 Nada mais é do que os próprios templates mas com dados reais, no caso dessa disciplina, iremos utilizar o termo "Telas" para se referir à Páginas.
 
 ### Links úteis
+
+É possível encontrar alguns templates de design system para se ter alguma ideia de como funciona o mesmo, [aqui um exemplo](https://www.figma.com/file/vaVcUbiIzWKhC2Gjuc4oE0/Design-System-Template-(Community)?type=design&node-id=32172-636&mode=design&t=dJaFK4d72KVsx3DN-0)
+
 https://www.figma.com/design-systems/
 
 https://www.figma.com/blog/how-to-build-your-design-system-in-figma/
